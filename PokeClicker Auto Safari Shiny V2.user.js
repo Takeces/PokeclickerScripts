@@ -156,7 +156,7 @@
                 if (!SafariBattle.busy()) {
                     if (SafariBattle.enemy.shiny && !App.game.party.alreadyCaughtPokemon(SafariBattle.enemy.id, true)) {
 /*                     if (SafariBattle.enemy.shiny) { */
-                        if (SafariBattle.enemy.eating < 1 && App.game.farming.berryList[11]() > 25) {
+                        if (SafariBattle.enemy.eating < 1 && App.game.farming.berryInventory[11]() > 25) {
                             SafariBattle.throwBait(2);
                         } else if (Safari.balls() > 0) { //prevent balls to be negative and lock the safari
                             SafariBattle.throwBall();
